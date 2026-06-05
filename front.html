@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="mstyle.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<div id="tryonModal" class="tryon-modal">
+  <div class="tryon-box">
+    <button class="close-btn" type="button">×</button>
+    <h3>Virtual Try-On (Live)</h3>
+<div class="tryon-stage">
+  <video id="cameraFeed" autoplay playsinline muted></video>
+  <canvas id="overlayCanvas"></canvas>
+</div>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose/pose.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+<body>
+  <section class="header">
+    <a href="front.html"><img src="llevo logo.png" class="logo" alt=""></a>
+    
+
+    <div>
+      <ul class="navbar">
+        <li><a class="active" href="index.html">HOME</a></li>
+        <li><a href="shop.html">SHOP</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="Contact.html">CONTACT</a></li>
+        <li><a href="#"><img src="shopping bag.png" class="icon" alt=""></a></li>
+     
+      </ul>
+    </div>
+  </section>
+  <section class="hero"> 
+    <h3>Trade-in-offer</h3>
+    <h2>SUPER VALUE DEALS</h2>
+    <h1>On all products</h1>
+    <p>Save more with coupons & up to 70%</p>
+    <button>SHOP NOW</button>
+
+  </section>
+  <section class="features">
+  <div class="feature-card">
+    <i class="fa-solid fa-truck-fast"></i>
+    <h6>Free Shipping</h6>
+    <p>On all orders</p>
+  </div>
+
+  <div class="feature-card">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <h6>Online Order</h6>
+    <p>Easy & secure</p>
+  </div>
+
+  <div class="feature-card">
+    <i class="fa-solid fa-tags"></i>
+    <h6>Promotions</h6>
+    <p>Best deals</p>
+  </div>
+
+  <div class="feature-card">
+    <i class="fa-solid fa-face-smile"></i>
+    <h6>Happy Sell</h6>
+    <p>Trusted by users</p>
+  </div>
+
+  <div class="feature-card">
+    <i class="fa-solid fa-headset"></i>
+    <h6>24/7 Support</h6>
+    <p>We’re here for you</p>
+  </div>
+</section>
+
+  </section>
+  <section class="container">
+    <div class="product-card">
+  <div class="product-media">
+    <img src="pro3-removebg-preview - Copy.png" alt="Men White Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men White T-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+  <div class="product-card">
+  <div class="product-media">
+    <img src="pro3.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro4.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro5.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro6.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro7.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro8.png" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro 21.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro10.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro11.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro 12.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro13.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro 14.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro 15.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+ <div class="product-card">
+  <div class="product-media">
+    <img src="pro 16.jpg" alt="Men Black Tie-Dye T-shirt" class="product-img">
+
+    <!-- Quick actions overlay -->
+    <div class="product-actions">
+      <button type="button" class="icon-btn tryon-btn" aria-label="Virtual Try-On">
+        <i class="fa-solid fa-camera"></i>
+      </button>
+
+      <button type="button" class="icon-btn cart-btn" aria-label="Add to cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </button>
+    </div>
+  </div>
+
+  <div class="product-info">
+    <span class="brand">Tie-Dye</span>
+    <h5 class="product-title">Men BlackT-shirt</h5>
+
+    <div class="rating" aria-label="Rating 4 out of 5">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <span class="rating-text">4.0</span>
+    </div>
+
+    <div class="price-row">
+      <h4 class="price">₹800</h4>
+      <span class="badge">New</span>
+    </div>
+  </div>
+</div>
+       
+</section>
+<section class="sm-banner">
+  <div class="banner-box">
+    <h4>Crazy Deals</h4>
+    <h2>Buy 1 get 1 free</h2>
+    <span>The best classic dress is on sale at LLevo</span>
+    <button class="white">Learn More</button>
+  </div>
+  <div class=" banner-box2">
+    <h4>Spring/Summer</h4>
+    <h2>Upcomming Season</h2>
+    <span>The best classic dress is on sale at LLevo</span>
+    <button class="white">Collection</button>
+  </div>
+</section>
+<section class="banner3">
+  <div class="b-box">
+    <h2>Seasonal Sale</h2>
+    <h3>Winter collection-50% Off</h3>
+  </div>
+  <div class="b-box2">
+    <h2>New Ethnic Collection</h2>
+    <h3>Off up to 20%</h3>
+  </div>
+  <div class="b-box3">
+    <h2>T-shirts</h2>
+    <h3>New Trendy Prints</h3>
+  </div>
+
+</section>
+<section class="newsletter">
+  <div class="newstext">
+    <h4>Sign Up for Newsletters</h4>
+    <p>Email updates about our latest shop and <span>special offers.</span></p>
+  <div class="form">
+    <input type="text" placeholder="Your email address">
+    <button>Sign Up</button>
+  </div>
+
+  </div>
+</section>
+  <script src="script.js"></script>
+</body>
+</html>
